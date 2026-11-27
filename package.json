@@ -1,0 +1,26 @@
+{
+  "name": "kotoba-reader",
+  "version": "1.0.0",
+  "license": "PolyForm-Strict-1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm:api\" \"npm:vite\"",
+    "api": "node server.js",
+    "vite": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "express": "^5.1.0",
+    "html-to-image": "^1.11.13",
+    "jsdom": "^26.1.0",
+    "jszip": "^3.10.1",
+    "kuromoji": "^0.1.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "vite": "^7.1.12"
+  }
+}
